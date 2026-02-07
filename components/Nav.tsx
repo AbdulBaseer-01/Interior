@@ -233,24 +233,24 @@ const Nav = () => {
 
   const navItems = ['HOME', 'SERVICES', 'PRODUCTS', 'PORTFOLIO', 'ABOUT']
 
-  const menuVariants = {
-    closed: {
-      opacity: 0,
-      x: '100%',
-      transition: {
-        duration: 0.3,
-        ease: 'easeInOut'
-      }
-    },
-    open: {
-      opacity: 1,
-      x: 0,
-      transition: {
-        duration: 0.4,
-        ease: 'easeOut'
-      }
-    }
-  }
+//   const menuVariants = {
+//     closed: {
+//       opacity: 0,
+//       x: '100%',
+//       transition: {
+//         duration: 0.3,
+//         ease: 'easeInOut'
+//       }
+//     },
+//     open: {
+//       opacity: 1,
+//       x: 0,
+//       transition: {
+//         duration: 0.4,
+//         ease: 'easeOut'
+//       }
+//     }
+//   }
 
   const itemVariants = {
     closed: { opacity: 0, x: 20 },
@@ -375,13 +375,11 @@ const Nav = () => {
             />
 
             <motion.div
-              variants={menuVariants}
               initial="closed"
               animate="open"
               exit="closed"
               className='fixed top-0 right-0 bottom-0 w-[80%] sm:w-[60%] md:w-[50%] bg-white shadow-2xl z-50 lg:hidden overflow-y-auto'
             >
-              {/* Close button inside menu */}
               <div className='absolute top-6 right-6'>
                 <motion.button
                   whileTap={{ scale: 0.9 }}
