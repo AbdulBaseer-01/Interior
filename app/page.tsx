@@ -8,7 +8,7 @@ import Services from "@/components/Services";
 
 export default function Home() {
   return (
-    <div className="bg-amber-50">
+    <div className="bg-amber-50 overflow-hidden">
       <main>
         <Nav />
         <Hero />
